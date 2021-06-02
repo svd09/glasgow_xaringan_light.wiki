@@ -1,1 +1,0 @@
-glasgow_xaringan_light
