@@ -26,3 +26,5 @@
 
    - (https://github.com/gnab/remark/wiki) This a link to the **remark.js** wiki. Xaringan uses the framework of **remark.js**, so that users can work in R and use Rmarkdown syntax with **remark.js** working _under the hood_. However, if users want a more in-depth understanding, they can puruse this link.
    - (https://garthtarr.github.io/sydney_xaringan/#1) This is a template created by Garth Tarr for the University of Sydney. Some of the customisation used in this package have been picked up from his package.
+
+* Knitting the template will create the slide deck in html format 
