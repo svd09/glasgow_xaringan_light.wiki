@@ -31,11 +31,12 @@
 * Knitting the template will create the slide deck in html format 
 
 * Users should at least use the **glasgow_light.css** as that contains the font, colors and other specifications like images, logo etc. Depending upon the title slide format, users should include either the **image_title** or the **plain_title**. _Blockquotes.css_ and _outline.css_ are optional. 
-Blockquotes allow for inserting bullet points or quotes into a colored box like this:
+
+* Blockquotes allow for inserting bullet points or quotes into a colored box like this:
 
 
 
-Outline.css creates a colored tag with some text like this:
+* Outline.css creates a colored tag with some text like this:
 
 
 Both .css code is obtained from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan)
