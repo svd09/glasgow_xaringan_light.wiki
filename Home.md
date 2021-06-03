@@ -1,1 +1,1 @@
-Welcome to the glasgow_xaringan_light wiki!
+Welcome to the glasgow_xaringan_light wiki! This Wiki provides some tips of using the glasgow_xaringan_light template. **Xaringan** is an exceptional library created by the famous genius **Yihui Xie** and colleagues at _Rstudio_. It helps to make beautiful, customisable slides in Rmarkdown. But what makes this tool more attractive is the ease of customisation by adding a little bit of _css_. I am not myself a web designer or computer programmer, but _xaringan_ users know that a little bit of css goes a long way! 
