@@ -41,6 +41,6 @@
 
 * css code for blockquotes, custom text colors and outline text is obtained and slightly modified from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan). I would recommend checking out this package for an even more variety of templates.
 
-*  
+* This is a link to example slides created with this template. 
 
 
