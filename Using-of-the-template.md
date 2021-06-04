@@ -10,13 +10,12 @@
      - logos.jpg = U of Glasgow logo that is seen in the top right hand corner of each slide 
      - timage.jpg = Image for title slide 
   - css files = these css files provide customization of the slide deck
-     - glasgow_light.css
-     - image_title.css
-     - plain_title.css
-     - blockquote.css
-     - outline.css
-     - text_color.css
-
+     - glasgow_light.css = the main css that should be added to every presentation
+     - image_title.css = add for the image title slide 
+     - plain_title.css = add for the plain background title slide 
+     - blockquote.css = add to enable blockquotes 
+     - outline.css = add to enable outline text 
+     - text_color.css = add to enable further text color customization ...
 
 * Users not familiar with the xaringan package should review the following useful links:
 
@@ -36,12 +35,9 @@
 
 * Blockquotes allow for inserting bullet points or quotes into a colored box like this:
 
-
-
 * Outline.css creates a colored tag with some text like this:
 
 * Custom font colors - H1 are University blue, H2 are University burgundy and bold fonts are University pillarbox. Apart from these default set colors, users have the option of University cobalt, rust, moss and thistle. These color css elements are available from the text_color.css file. If users want to add this customization to their slides, then this css file should be added to the yaml  
-
 
 * Both .css code is obtained from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan)
 
