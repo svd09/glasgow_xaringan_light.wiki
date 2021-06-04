@@ -39,6 +39,8 @@
 
 * Custom font colors - H1 are University blue, H2 are University burgundy and bold fonts are University pillarbox. Apart from these default set colors, users have the option of University cobalt, rust, moss and thistle. These color css elements are available from the text_color.css file. If users want to add this customization to their slides, then this css file should be added to the yaml  
 
-* Both .css code is obtained from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan)
+* css code for blockquotes, custom text colors and outline text is obtained and slightly modified from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan). I would recommend checking out this package for an even more variety of templates.
+
+*  
 
 
