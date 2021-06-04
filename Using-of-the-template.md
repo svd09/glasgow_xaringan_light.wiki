@@ -5,15 +5,17 @@
 * Apart from the skeleton.Rmd file, the package also contains images and .css files for styling. Therefore, users will be directed to create a named folder.
 
 * In this folder, the following files should be available to users:
-  - skeleton.Rmd
-  - glasgow_light.css
-  - image_title.css
-  - plain_title.css
-  - blockquote.css
-  - outline.css
-  - logos.jpg
-  - timage.jpg
-  - UoG_keyline.jpg
+    - skeleton.Rmd = this is the main template containing the yaml , title slide details and example slides. Users can start creating new slides after the title slide and use the skeleton template slides available to create their own slides. 
+  - image files = there are two image files available with this package 
+     - logos.jpg = U of Glasgow logo that is seen in the top right hand corner of each slide 
+     - timage.jpg = Image for title slide 
+  - css files = these css files provide customization of the slide deck
+     - glasgow_light.css
+     - image_title.css
+     - plain_title.css
+     - blockquote.css
+     - outline.css
+     - text_color.css
 
 
 * Users not familiar with the xaringan package should review the following useful links:
@@ -38,5 +40,9 @@
 
 * Outline.css creates a colored tag with some text like this:
 
+* Custom font colors - H1 are University blue, H2 are University burgundy and bold fonts are University pillarbox. Apart from these default set colors, users have the option of University cobalt, rust, moss and thistle. These color css elements are available from the text_color.css file. If users want to add this customization to their slides, then this css file should be added to the yaml  
 
-Both .css code is obtained from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan)
+
+* Both .css code is obtained from the excellent [sydney_xaringan package](https://github.com/garthtarr/sydney_xaringan)
+
+
